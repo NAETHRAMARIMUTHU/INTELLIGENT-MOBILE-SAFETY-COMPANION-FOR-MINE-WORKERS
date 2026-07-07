@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOS Emergency</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body class="sos-body">
+
+    <div class="sos-container">
+
+        <h1>
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            SOS Emergency
+        </h1>
+
+        <p class="sos-text">
+            Press the SOS button below to send an emergency alert to the supervisor.
+        </p>
+
+        <button class="sos-button" onclick="sendSOSAlert()">
+            <i class="fa-solid fa-bell"></i><br>
+            SOS
+        </button>
+
+        <div class="emergency-details">
+
+            <h2>Emergency Contacts</h2>
+
+            <p>
+                <i class="fa-solid fa-user-shield"></i>
+                <strong>Supervisor:</strong> Mr. Kumar
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                <strong>Phone:</strong> +91 98765 43210
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                <strong>Location:</strong> Karur Mine
+            </p>
+
+            <p>
+                <i class="fa-solid fa-clock"></i>
+                <strong>Status:</strong> Ready to Send Alert
+            </p>
+
+        </div>
+
+        <a href="dashboard.html" class="back-btn">
+            <i class="fa-solid fa-arrow-left"></i>
+            Back to Dashboard
+        </a>
+
+    </div>
+    <script>
+        function sendSOSAlert() {
+            alert("Emergency alert sent to the supervisor!");
+        }
+    </script>
+
+</body>
+</html>
